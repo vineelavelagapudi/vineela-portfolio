@@ -1,0 +1,30 @@
+/** One-line, section-aware remarks from Nex, shown in its bubble. Rationed by `bubble-policy`. */
+export const SECTION_TIPS: Record<string, string> = {
+  about: "Click me any time to ask how Vineela builds dashboards, or about her GenAI work.",
+  work: "Each card leads with its measured result. Ask me how any of them was built.",
+  nex: "That's me. Ask anything and watch which tools I call.",
+  experience: "Ask what Vineela owned end to end in any role. I answer from the case studies.",
+  skills: "Want to know where she used a skill? Ask me.",
+  contact: "Not sure what to write? Describe the role and I'll summarise Vineela's fit.",
+};
+
+export const TIP_RULES = {
+  /** How long a section must hold the screen before its tip shows. */
+  dwellMs: 2500,
+  /** Minimum gap between two tips. */
+  gapMs: 20_000,
+  /** Tips per session, at most. */
+  maxPerSession: 3,
+  /** How long a tip stays up when not hovered or focused. */
+  showMs: 6000,
+};
+
+/** What Nex says in a section's dock while it rests there and has nothing else to say. Short: one line beside the socket. */
+export const DOCK_PROMPTS: Record<string, string> = {
+  about: "Ask me what she owns end to end.",
+  experience: "Ask what she owned in any role.",
+  skills: "Ask where she used a skill.",
+  work: "Ask how any of these was built.",
+  nex: "That's me. Ask, and watch the tools I call.",
+  contact: "Paste a role and I'll check her fit.",
+};

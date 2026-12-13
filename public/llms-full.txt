@@ -1,0 +1,11 @@
+# Vineela Velagapudi — Portfolio
+
+Senior Data Analyst in Hyderabad with 9 years of experience in Power BI, DAX, SQL, Microsoft Fabric and Generative AI.
+
+## Work
+- /work/fabric-data-agent — SAP sales analytics with a Fabric Data Agent (proof of concept)
+- /work/performance-suite — cross-departmental KPI reporting
+- /work/government-data — analytics-ready data and natural-language-to-SQL
+- /work/build-connect — contributions to an AI construction takeoff tool
+
+Contact: use the contact form on the site.
