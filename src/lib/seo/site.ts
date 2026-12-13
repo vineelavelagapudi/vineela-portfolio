@@ -1,7 +1,7 @@
 import { caseStudies, getCaseStudyPath } from "@/data/case-studies";
 import { about, personalInfo } from "@/data/portfolio";
 
-const siteUrl = "http://localhost:3000";
+const siteUrl = "https://vineela-portfolio.onrender.com";
 export const ogLocale = "en_IN";
 
 export const siteConfig = {
