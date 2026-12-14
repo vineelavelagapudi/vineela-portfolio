@@ -6,8 +6,8 @@ export const personalInfo = {
   tagline: "I turn complex data into clear decisions, with Power BI, SQL, Microsoft Fabric and Generative AI.",
   focus: "Get in touch about data analytics, business intelligence and Generative AI work.",
   email: "vineelavelagapudi33@gmail.com",
-  linkedin: "https://www.linkedin.com/", // TODO: add your profile URL
-  github: "https://github.com/", // TODO: add your profile URL
+  linkedin: "https://www.linkedin.com/in/naga-sai-vineela-velagapudi",
+  github: "https://github.com/vineelavelagapudi",
   resumeUrl: "/Vineela_Velagapudi_Resume.pdf",
 };
 
