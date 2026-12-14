@@ -1,7 +1,7 @@
 {
   "name": "my-next-js-portfolio-v2",
   "version": "1.0.0",
-  "description": "A modern Next.js portfolio for Nikunj Khitha showcasing GenAI platform engineering work, projects, experience, and interactive AI-powered features.",
+  "description": "A modern Next.js portfolio for Vineela Velagapudi showcasing GenAI platform engineering work, projects, experience, and interactive AI-powered features.",
   "type": "module",
   "homepage": "https://nikunj.codenex.dev",
   "repository": {
@@ -32,8 +32,8 @@
     "full-stack"
   ],
   "author": {
-    "name": "Nikunj Khitha",
-    "email": "njkhitha2003@gmail.com",
+    "name": "Vineela Velagapudi",
+    "email": "vineelavelagapudi33@gmail.com",
     "url": "https://nikunj.codenex.dev"
   },
   "license": "ISC",
