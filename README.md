@@ -63,6 +63,38 @@ The site loads without these, but chat and the contact form need them.
 | `src/data/metrics.ts` | Figures Nex can quote |
 | `src/lib/ai-config.ts` | Nex's instructions |
 
+## Project Structure
+
+vineela-portfolio/
+├── src/
+│   ├── app/                  # Pages and backend routes
+│   │   ├── page.tsx          # Home page
+│   │   ├── layout.tsx        # Shared page wrapper
+│   │   ├── work/             # Case study list and [slug] pages
+│   │   └── api/
+│   │       ├── chat/         # Nex backend
+│   │       └── contact/      # Contact form backend
+│   ├── components/           # UI pieces
+│   │   ├── HeroSection.tsx
+│   │   ├── AboutSection.tsx
+│   │   ├── ContactSection.tsx
+│   │   ├── NexChat.tsx
+│   │   └── ui/               # Basic reusable controls
+│   ├── data/                 # Your content
+│   │   ├── portfolio.ts
+│   │   ├── case-studies.ts
+│   │   └── metrics.ts
+│   ├── lib/                  # Chat logic, AI tools, rate limits
+│   ├── hooks/                # Reusable React behaviour
+│   └── assets/               # Logo and contact card
+├── public/                   # Resume, favicon, llms.txt
+├── package.json              # Dependencies and scripts
+├── next.config.ts            # Next.js settings
+├── tsconfig.json             # TypeScript settings
+├── .env.local                # Your keys, on your laptop only
+├── README.md
+└── LICENSE
+
 ## Contact
 
 - Email: vineelavelagapudi33@gmail.com
