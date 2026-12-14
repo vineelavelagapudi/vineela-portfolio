@@ -64,7 +64,7 @@ The site loads without these, but chat and the contact form need them.
 | `src/lib/ai-config.ts` | Nex's instructions |
 
 ## Project Structure
-
+```text
 vineela-portfolio/
 ├── src/
 │   ├── app/                  # Pages and backend routes
@@ -94,6 +94,7 @@ vineela-portfolio/
 ├── .env.local                # Your keys, on your laptop only
 ├── README.md
 └── LICENSE
+```
 
 ## Contact
 
