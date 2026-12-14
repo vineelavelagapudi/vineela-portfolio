@@ -71,4 +71,4 @@ The site loads without these, but chat and the contact form need them.
 
 ## Credits and license
 
-Adapted from [Nikunj Khitha's portfolio](https://github.com/Nikunj2003/My-Next-Js-Portfolio-v2). See `LICENSE`.
+See `LICENSE`.
