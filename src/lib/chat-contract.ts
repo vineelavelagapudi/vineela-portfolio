@@ -12,7 +12,7 @@ export const CHAT_SUGGESTION_TIMEOUT_MS = 4_000;
  * blocking round (3 x 9s) plus the reserve, or the budget would cancel a retry
  * that was about to succeed.
  */
-export const CHAT_TOTAL_RESPONSE_BUDGET_MS = 40_000;
+export const CHAT_TOTAL_RESPONSE_BUDGET_MS = 90_000;
 /**
  * Absolute client-side ceiling, as a backstop only.
  *
@@ -22,7 +22,7 @@ export const CHAT_TOTAL_RESPONSE_BUDGET_MS = 40_000;
  * is a backstop for a runtime that never sends another byte at all — the idle
  * timer is what catches an ordinary stall, and it fires far sooner.
  */
-export const CHAT_CLIENT_TIMEOUT_MS = 75_000;
+export const CHAT_CLIENT_TIMEOUT_MS = 130_000;
 
 /**
  * Aborts only when the stream goes SILENT for this long.

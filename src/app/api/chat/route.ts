@@ -68,11 +68,7 @@ const MAX_MESSAGE_LENGTH = 1200;
 const MAX_HISTORY_MESSAGE_LENGTH = 4000;
 /** Request bodies above this are refused before they are parsed. */
 const MAX_REQUEST_BODY_BYTES = 64 * 1024;
-/**
- * Output cap for every upstream completion. Keeps an answer within what the
- * 4000-char history limit will accept back on the next turn.
- */
-const MAX_COMPLETION_TOKENS = 1200;
+// No output token cap: answers use the model's own maximum length.
 /**
  * Wall-clock budget for the whole request, measured from its start. Sits below
  * `maxDuration` so this route ends the stream itself, with an error event,
@@ -410,7 +406,7 @@ async function streamCompletion(
     const response = await fetch(invokeUrl, {
       method: "POST",
       headers: { ...headers, Accept: "text/event-stream" },
-      body: JSON.stringify({ ...body, stream: true, max_tokens: MAX_COMPLETION_TOKENS }),
+      body: JSON.stringify({ ...body, stream: true }),
       signal: controller.signal,
     });
 
@@ -483,7 +479,10 @@ async function streamCompletion(
     buffer += decoder.decode();
     if (buffer) processLine(buffer);
 
-    if (!finished) throw new TruncatedStreamError();
+    // Some providers (Gemini's OpenAI-compatible endpoint) can close a stream
+    // cleanly without [DONE] or a finish_reason. A clean close that already
+    // delivered text or tool calls is complete; an empty one is still an error.
+    if (!finished && content.length === 0 && toolCallsByIndex.size === 0) throw new TruncatedStreamError();
 
     return { content, toolCalls: Array.from(toolCallsByIndex.values()) };
   } finally {
